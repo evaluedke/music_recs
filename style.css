@@ -1,0 +1,236 @@
+/* ---------- 1. SETTINGS: change colours, fonts and sizes here ---------- */
+
+:root {
+  /* Chrome tones, from dark to light */
+  --chrome-dark: #6f7680;
+  --chrome-mid: #b9bfc7;
+  --chrome-light: #eef1f4;
+  --chrome-white: #ffffff;
+
+  /* The second colour of the "duochrome" sheen. Try #c9b8e8 (lilac) or #e8d3b8 (gold) */
+  --tint: #b8cfe8;
+
+  --text: #1b1e22;
+  --text-soft: #4a5058;
+  --accent: #2b3d55;       /* links and buttons */
+  --accent-text: #ffffff;  /* text on buttons */
+
+  --font-headings: "Helvetica Neue", Arial, sans-serif;
+  --font-body: system-ui, sans-serif;
+
+  --page-width: 760px;
+  --card-size: 200px;      /* smallest width of a square card */
+  --start-page-width: 1240px;
+}
+
+
+/* ---------- 2. CHROME BACKGROUND ---------- */
+
+/* Pick the background by changing the file name:
+   background-silver.jpg  = liquid silver
+   background-holo.jpg    = pastel holographic
+   Any other picture you put in this folder works too. */
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  color: var(--text);
+  font-family: var(--font-body);
+  font-size: 17px;
+  line-height: 1.6;
+
+  background: var(--chrome-mid) url("background-silver.jpg") center / cover fixed;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+main {
+  max-width: var(--page-width);
+  margin: 0 auto;
+  padding: 56px 20px 80px;
+}
+
+h1, h2, h3 {
+  font-family: var(--font-headings);
+  font-weight: 300;
+  letter-spacing: 0.02em;
+  line-height: 1.2;
+}
+
+h1 { font-size: 3rem; margin: 0 0 12px; }
+h2 { font-size: 1.5rem; margin: 48px 0 16px; text-transform: uppercase; letter-spacing: 0.15em; }
+h3 { font-size: 1.1rem; margin: 0; font-weight: 500; }
+
+a { color: var(--accent); }
+
+.intro { font-size: 1.2rem; }
+
+
+/* ---------- 3. START PAGE: square playlist cards ---------- */
+
+main.wide {
+  max-width: var(--start-page-width);
+}
+
+/* Frosted strip behind the greeting so it is readable on the chrome */
+header,
+.choose {
+  display: block;
+  width: fit-content;
+  padding: 18px 26px;
+  border-radius: 14px;
+  background: rgba(255, 255, 255, 0.6);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+}
+
+header p { margin: 0; }
+
+.choose {
+  padding: 8px 18px;
+  margin: 36px 0 16px;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(var(--card-size), 1fr));
+  gap: 20px;
+}
+
+.card {
+  aspect-ratio: 1 / 1;     /* keeps every card square */
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 22px;
+  border-radius: 14px;
+  color: var(--text);
+  text-decoration: none;
+
+  /* frosted glass: the chrome background shines through */
+  background: rgba(255, 255, 255, 0.55);
+  backdrop-filter: blur(14px) saturate(1.3);
+  -webkit-backdrop-filter: blur(14px) saturate(1.3);
+  border: 1px solid rgba(255, 255, 255, 0.9);
+  box-shadow:
+    inset 0 1px 0 var(--chrome-white),
+    0 8px 24px rgba(0, 0, 0, 0.25);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.card:hover,
+.card:focus {
+  transform: translateY(-4px);
+  background: rgba(255, 255, 255, 0.72);
+  box-shadow:
+    inset 0 1px 0 var(--chrome-white),
+    0 14px 30px rgba(0, 0, 0, 0.3);
+}
+
+.card .icon {
+  width: 52px;
+  height: 52px;
+  margin-bottom: auto;     /* pushes the icon to the top, text to the bottom */
+}
+
+.card p {
+  margin: 6px 0 0;
+  /* at most 3 lines, so every card stays square */
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  font-size: 0.85rem;
+  line-height: 1.4;
+  color: var(--text-soft);
+}
+
+
+/* ---------- 4. MOOD PAGE ---------- */
+
+/* Frosted panel so the long texts stay easy to read on the chrome */
+#mood-page {
+  -webkit-backdrop-filter: blur(12px);
+  padding: 36px;
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.72);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.9);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+}
+
+.mood-icon .icon {
+  width: 56px;
+  height: 56px;
+  margin-bottom: 8px;
+}
+
+.back {
+  display: inline-block;
+  margin-bottom: 24px;
+  padding: 6px 16px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.7);
+  color: var(--text);
+  text-decoration: none;
+}
+
+.button {
+  display: inline-block;
+  padding: 12px 22px;
+  border-radius: 999px;
+  background: var(--accent);
+  color: var(--accent-text);
+  text-decoration: none;
+}
+
+.coming-soon,
+.details {
+  color: var(--text-soft);
+}
+
+
+/* ---------- 5. ONE PIECE IN THE LIST ---------- */
+
+.piece {
+  padding: 24px 0;
+  border-top: 1px solid rgba(0, 0, 0, 0.12);
+}
+
+.piece p {
+  margin: 8px 0 0;
+}
+
+.details {
+  font-size: 0.9rem;
+}
+
+
+/* ---------- 6. FOOTER (icon credit) ---------- */
+
+footer {
+  width: fit-content;
+  margin: 0 auto 32px;
+  padding: 6px 16px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.6);
+  font-size: 0.8rem;
+  color: var(--text-soft);
+}
+
+footer a { color: var(--text-soft); }
+
+
+/* ---------- 7. SMALL SCREENS (phones) ---------- */
+
+@media (max-width: 520px) {
+  h1 { font-size: 2.2rem; }
+  :root { --card-size: 140px; }
+  .cards { gap: 12px; }
+  .card { padding: 16px; }
+  .card p { display: none; }   /* teaser hidden on phones, title is enough */
+  #mood-page { padding: 22px; }
+  .choose { font-size: 1.1rem; letter-spacing: 0.08em; }
+}
