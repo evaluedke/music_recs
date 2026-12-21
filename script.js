@@ -31,7 +31,7 @@ function showMoodPage() {
     return;
   }
 
-  document.title = mood.title + " – Classical picks for Kal";
+  document.title = mood.title + " – Classical picks";
 
   const first = pieces[mood.startWith];
 
