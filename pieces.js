@@ -630,6 +630,50 @@ const pieces = {
     length: "5:16",
     story: `Written for the coronation of King George II in 1727 and sung at every British coronation since, most recently for Charles III in 2023. If it sounds familiar, the UEFA Champions League anthem is closely modelled on it.`,
     listenFor: `The build-up: well over a minute of rippling strings growing steadily louder, until the choir bursts in with “Zadok the priest!” Then wait for the shouts of “God save the King!”`
+  },
+    "ravel-quartet": {
+    composer: "Ravel",
+    title: "String Quartet in F major: II. Assez vif. Très rythmé",
+    performers: "Mandelring Quartett",
+    length: "6:26",
+    story: `Ravel wrote his only string quartet in 1903, aged 28, while still a student. He dedicated it to his teacher Fauré, who didn't like the finale. Debussy, so the story goes, told him not to change a single note.`,
+    listenFor: `It starts with all four players plucking instead of bowing, like a giant guitar. Listen for the rhythm tipping between groups of two and three, so the beat keeps shifting under your feet. The slow, misty middle section is pure Impressionism.`
+  },
+
+  "bartok-concerto": {
+    composer: "Bartók",
+    title: "Concerto for Orchestra: II. Giuoco delle coppie",
+    performers: "Chicago Symphony Orchestra, Sir Georg Solti",
+    length: "6:11",
+    story: `Bartók fled Hungary for New York in 1940 and was poor, homesick and seriously ill when the Boston Symphony commissioned this piece in 1943. It became his greatest success, and he died two years later. Solti, Hungarian like Bartók, made it a speciality.`,
+    listenFor: `The title means “game of pairs”. A lone side drum starts, then the instruments enter two by two: bassoons, oboes, clarinets, flutes and muted trumpets, each pair playing in its own fixed interval. In the middle comes a solemn brass hymn, then the pairs return, more tangled than before.`
+  },
+
+  "gershwin-rhapsody": {
+    composer: "Gershwin",
+    title: "Rhapsody in Blue",
+    performers: "Leonard Bernstein, Columbia Symphony Orchestra",
+    length: "16:27",
+    story: `Gershwin was 25 when he read in a newspaper that he was writing a “jazz concerto” for bandleader Paul Whiteman's concert in February 1924. He hadn't started. He wrote it in a few weeks and played the piano part at the premiere, partly improvised. Here Bernstein plays and conducts at the same time.`,
+    listenFor: `The opening clarinet slide. It began as a clarinettist's joke in rehearsal, and Gershwin kept it. Then wait for the big, slow love theme about two-thirds of the way through.`
+  },
+
+  "stravinsky-petrushka-1": {
+    composer: "Stravinsky",
+    title: "Petrushka, Part 1: The Shrovetide Fair",
+    performers: "City of Birmingham Symphony Orchestra, Sir Simon Rattle",
+    length: "7:20",
+    story: `A ballet for Diaghilev's Ballets Russes, premiered in Paris in 1911 with Nijinsky as Petrushka: a straw puppet who has a soul and falls hopelessly in love. It opens at a winter fair in St Petersburg, full of crowds, drunks, dancers and street musicians.`,
+    listenFor: `Several tunes playing at once, like walking through a crowd. One of them is a street organ playing a French music-hall song. Stravinsky borrowed it thinking it was a folk tune, and had to pay royalties to its composer. At the end the Showman plays his flute and the puppets wake up.`
+  },
+
+  "stravinsky-petrushka-2": {
+    composer: "Stravinsky",
+    title: "Petrushka, Part 1: Russian Dance",
+    performers: "City of Birmingham Symphony Orchestra, Sir Simon Rattle",
+    length: "2:32",
+    story: `The three puppets (Petrushka, the Ballerina and the Moor) suddenly jump down from their little theatre and dance among the astonished crowd. Petrushka began life as a concert piece for piano and orchestra, which is why the piano has such a big part.`,
+    listenFor: `The stomping, jerky rhythm of wooden limbs, with the piano hammering away right in the middle of the orchestra. It's the most fun two and a half minutes on the whole site.`
   }
 
 };
