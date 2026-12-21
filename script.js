@@ -40,8 +40,6 @@ function showMoodPage() {
     <h1>${mood.title}</h1>
     ${mood.text.map(paragraph => `<p>${paragraph}</p>`).join("")}
     ${playlistButton(mood)}
-    <p><strong>New to this? Start with:</strong>
-      <a href="#${mood.startWith}">${first.composer}, ${first.title}</a></p>
     ${mood.sections.map(sectionHtml).join("")}
   `;
 }
@@ -87,8 +85,7 @@ function pieceHtml(id) {
     <article class="piece" id="${id}">
       <h3>${piece.composer}: ${piece.title}</h3>
       <p class="details">
-        ${details} ·
-        <a href="https://open.spotify.com/search/${searchText}" target="_blank" rel="noopener">Find on Spotify</a>
+        ${details}
       </p>
       <p>${piece.story}</p>
       <p><strong>Listen for:</strong> ${piece.listenFor}</p>
