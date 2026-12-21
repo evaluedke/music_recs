@@ -27,9 +27,7 @@ const moods = [
       // "And a second one here."
     ],
     sections: [
-      { heading: "Quiet", pieces: ["debussy-clair", "debussy-reflets", "liszt-liebestraum", "schubert-impromptu", "chopin-nocturne", "schubert-wanderer", "beethoven-109", "schubert-960"] },
-      { heading: "Virtuosic", pieces: ["chopin-ballade", "chopin-polonaise", "beethoven-appassionata", "chopin-sonata-1", "chopin-sonata-2", "chopin-sonata-3", "chopin-sonata-4", "prokofiev-sonata-7"] }
-    ]
+      { heading: "Pieces", pieces: ["debussy-clair","liszt-liebestraum", "schubert-impromptu", "debussy-reflets","chopin-nocturne", "chopin-ballade","chopin-polonaise","beethoven-appassionata", "chopin-sonata-1", "chopin-sonata-2", "chopin-sonata-3","beethoven-109", "schubert-960","prokofiev-sonata-7","rachmaninoff-concerto-2", "rachmaninoff-concerto-3"] }]
   },
 
   // ------------------------------------------------------------
@@ -45,8 +43,7 @@ const moods = [
       // "And a second one here."
     ],
     sections: [
-      { heading: "Piano", pieces: ["debussy-clair", "debussy-reflets"] },
-      { heading: "Orchestra", pieces: ["debussy-faune", "ravel-daybreak", "debussy-mer", "yoshimatsu-birds"] }
+      { heading: "Pieces", pieces: ["ravel-daybreak","ravel-valse","debussy-mer","debussy-clair","debussy-faune", "debussy-reflets"] }
     ]
   },
 
@@ -63,8 +60,7 @@ const moods = [
       // "And a second one here."
     ],
     sections: [
-      { heading: "Rachmaninoff", pieces: ["rachmaninoff-concerto-2", "rachmaninoff-2-3", "rachmaninoff-concerto-3", "rachmaninoff-isle"] },
-      { heading: "Young Prokofiev", pieces: ["prokofiev-concerto-2", "prokofiev-concerto-3"] }
+      { heading: "Pieces", pieces: ["tchaikovsky-5","rachmaninoff-2-3", "rachmaninoff-concerto-3", "rachmaninoff-concerto-2","tchaikovsky-violin-1"] }
     ]
   },
 
@@ -100,8 +96,7 @@ const moods = [
       // "And a second one here."
     ],
     sections: [
-      { heading: "Grief", pieces: ["grieg-aase", "beethoven-7-2", "beethoven-3-2", "chopin-sonata-3", "schubert-unfinished", "rachmaninoff-isle"] },
-      { heading: "Comfort and farewell", pieces: ["mahler-2-4", "schubert-quintet", "mahler-9-1", "mahler-9-4"] }
+      { heading: "Pieces", pieces: ["grieg-aase", "beethoven-3-2", "beethoven-7-2", "mahler-2-4","mahler-4-3",  "mahler-9-1", "mahler-9-4", "schubert-unfinished","schubert-quintet","rachmaninoff-isle"] }
     ]
   },
   
@@ -118,8 +113,7 @@ const moods = [
       // "And a second one here."
     ],
     sections: [
-      { heading: "Daydreams", pieces: ["debussy-faune", "yoshimatsu-birds", "dvorak-8-3", "liszt-liebestraum", "schubert-impromptu"] },
-      { heading: "Longing", pieces: ["brahms-3-3", "mahler-5-4", "mahler-4-3"] }
+      { heading: "Pieces", pieces: ["yoshimatsu-birds", "dvorak-8-3", "debussy-mer","debussy-faune", "mahler-5-4", "rachmaninoff-concerto-2","brahms-3-3","sibelius-violin","ravel-daybreak"] }
     ]
   },
   // ------------------------------------------------------------
@@ -135,8 +129,7 @@ const moods = [
       // "And a second one here."
     ],
     sections: [
-      { heading: "Orchestra", pieces: ["ravel-valse", "debussy-mer", "brahms-4-4", "brahms-3-4", "mahler-2-3", "mahler-5-2"] },
-      { heading: "Piano", pieces: ["chopin-ballade", "beethoven-appassionata"] }
+      { heading: "Pieces", pieces: ["brahms-3-4","brahms-4-4","mahler-2-3","mahler-5-2","ravel-valse","beethoven-appassionata","rachmaninoff-concerto-2","rachmaninoff-concerto-3"] }
     ]
   },
 
@@ -153,9 +146,7 @@ const moods = [
       // "And a second one here."
     ],
     sections: [
-      { heading: "The Viennese classics", pieces: ["mozart-41-4", "beethoven-3-1", "beethoven-3-2", "beethoven-7-2", "schubert-unfinished"] },
-      { heading: "Brahms and Bruckner", pieces: ["brahms-3-3", "brahms-3-4", "brahms-4-4", "bruckner-7-1"] },
-      { heading: "Mahler", pieces: ["mahler-5-4", "mahler-4-3", "mahler-5-2", "mahler-2-3", "mahler-2-4", "mahler-2-5a", "mahler-2-5b", "mahler-9-1", "mahler-9-4"] }
+      { heading: "Pieces", pieces: ["mozart-41-4", "beethoven-3-1", "beethoven-3-2", "brahms-3-3", "bruckner-7-1","mahler-2-3", "mahler-2-4", "mahler-2-5a", "mahler-2-5b","mahler-9-1", "mahler-9-4","mahler-5-4"] }
     ]
   },
 
@@ -172,8 +163,7 @@ const moods = [
       // "And a second one here."
     ],
     sections: [
-      { heading: "Strings", pieces: ["sibelius-violin", "dvorak-cello"] },
-      { heading: "Piano", pieces: ["beethoven-concerto-4-2", "beethoven-concerto-4-3", "rachmaninoff-concerto-2", "rachmaninoff-concerto-3", "prokofiev-concerto-2", "prokofiev-concerto-3"] }
+      { heading: "Pieces", pieces: ["dvorak-cello","sibelius-violin", "bruch-violin","rachmaninoff-concerto-2", "rachmaninoff-concerto-3","scriabin-f"] }
     ]
   },
 
@@ -190,8 +180,7 @@ const moods = [
       // "And a second one here."
     ],
     sections: [
-      { heading: "Straight to the goosebumps", pieces: ["sibelius-5-3", "dvorak-9-4", "mozart-41-4", "beethoven-3-1", "chopin-polonaise"] },
-      { heading: "The long climb", pieces: ["sibelius-7", "mahler-2-5a", "mahler-2-5b"] }
+      { heading: "Pieces", pieces: ["sibelius-5-3", "dvorak-9-4", "mozart-41-4", "beethoven-3-1","bruckner-7-1","mahler-2-5a", "mahler-2-5b","wagner-parsifal","handel-zadok","sibelius-7"] }
     ]
   }
 
