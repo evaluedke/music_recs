@@ -50,7 +50,16 @@ function playlistButton(mood) {
   if (mood.spotify === "") {
     return `<p class="coming-soon">Spotify playlist coming soon.</p>`;
   }
-  return `<p><a class="button" href="${mood.spotify}" target="_blank" rel="noopener">Open the Spotify playlist</a></p>`;
+
+  // Turns a normal link (open.spotify.com/playlist/...)
+  // into the player address (open.spotify.com/embed/playlist/...)
+  const embedLink = mood.spotify.replace("open.spotify.com/", "open.spotify.com/embed/");
+
+  return `
+    <iframe class="spotify" src="${embedLink}" loading="lazy"
+      allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"></iframe>
+    <p><a href="${mood.spotify}" target="_blank" rel="noopener">Open in Spotify</a></p>
+  `;
 }
 
 function sectionHtml(section) {
