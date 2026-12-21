@@ -20,7 +20,7 @@ const moods = [
     icon: "piano",
     title: "Piano Highlights",
     teaser: "",
-    spotify: "https://open.spotify.com/playlist/3aTBCKBb2uDQfVA5FoDKYA?si=7608fdf8d3cc4425",
+    spotify: "https://open.spotify.com/playlist/3aTBCKBb2uDQfVA5FoDKYA?si=d8b77d2a8995447d",
     startWith: "debussy-clair",
     text: [
       // "Write your first paragraph here.",
