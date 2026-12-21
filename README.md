@@ -1,4 +1,4 @@
-# Classical picks for Kal
+# Classical music picks 
 
 A small website without any frameworks or build steps. To preview it, double-click `index.html`.
 
@@ -6,12 +6,12 @@ A small website without any frameworks or build steps. To preview it, double-cli
 
 | File | What it does | Change it when… |
 |---|---|---|
-| `moods.js` | The moods: titles, intro texts, Spotify links, order of pieces | you want to edit or re-sort a playlist |
-| `pieces.js` | Every piece with its story and listening tip | you want to edit a text or add a piece |
-| `style.css` | The design. Colours and fonts are at the very top | you want to change the look |
-| `background-*.jpg` | The two chrome backgrounds (pick one at the top of `style.css`, section 2) | you want another background |
+| `moods.js` | The moods: titles, intro texts, Spotify links, order of pieces | playlists can be adjusted |
+| `pieces.js` | Every piece with its story and listening tip | can be adjusted |
+| `style.css` | The design. Colours and fonts are at the very top | can be adjusted |
+| `background-*.jpg` | The two chrome backgrounds (pick one at the top of `style.css`, section 2) | can be adjusted|
 | `icons/` | The icons on the playlist cards (black PNGs, transparent background) | you want a different icon: put a PNG here and write its name in `moods.js` |
-| `index.html` | Start page with the greeting | you want to change the greeting |
+| `index.html` | Start page with the greeting | can be adjusted |
 | `mood.html` | Empty frame used by every mood page | rarely |
 | `script.js` | Puts the texts into the pages | rarely |
 
