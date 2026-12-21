@@ -20,7 +20,7 @@ const moods = [
     icon: "piano",
     title: "Piano Highlights",
     teaser: "",
-    spotify: "",
+    spotify: "https://open.spotify.com/playlist/3aTBCKBb2uDQfVA5FoDKYA?si=7608fdf8d3cc4425",
     startWith: "debussy-clair",
     text: [
       // "Write your first paragraph here.",
@@ -38,7 +38,7 @@ const moods = [
     icon: "impressionistic",
     title: "Impressionistic",
     teaser: "",
-    spotify: "",
+    spotify: "https://open.spotify.com/playlist/0DsxE2PKrv1NAlbGOPj3PH?si=e4a309dce9fd4f70",
     startWith: "debussy-clair",
     text: [
       // "Write your first paragraph here.",
@@ -56,7 +56,7 @@ const moods = [
     icon: "heart",
     title: "Romantic Russians",
     teaser: "",
-    spotify: "",
+    spotify: "https://open.spotify.com/playlist/0vnWheXimAQ7vJPVvgpWEc?si=47a60abde00e4794",
     startWith: "rachmaninoff-concerto-2",
     text: [
       // "Write your first paragraph here.",
@@ -74,7 +74,7 @@ const moods = [
     icon: "oppressed",
     title: "Oppressed Russians",
     teaser: "",
-    spotify: "",
+    spotify: "https://open.spotify.com/playlist/3glZiwOnD0OuUVaffjtqgm?si=b19a396272c14f25",
     startWith: "shostakovich-10-2",
     text: [
       // "Write your first paragraph here.",
@@ -93,7 +93,7 @@ const moods = [
     icon: "emotional",
     title: "Emotional",
     teaser: "",
-    spotify: "",
+    spotify: "https://open.spotify.com/playlist/0oxBez8nQkDTHv1SHXfUzL?si=6047088b16594400",
     startWith: "beethoven-7-2",
     text: [
       // "Write your first paragraph here.",
@@ -111,7 +111,7 @@ const moods = [
     icon: "dreaming",
     title: "Wistful",
     teaser: "",
-    spotify: "",
+    spotify: "https://open.spotify.com/playlist/4kUEayYHWgloLNdEb3rGP7?si=edb2593dbcd242ec",
     startWith: "brahms-3-3",
     text: [
       // "Write your first paragraph here.",
@@ -128,7 +128,7 @@ const moods = [
     icon: "dramatic",
     title: "Dramatic",
     teaser: "",
-    spotify: "",
+    spotify: "https://open.spotify.com/playlist/3uH1vgedmphM0CH210CRCj?si=6cff46477cc64ee7",
     startWith: "ravel-valse",
     text: [
       // "Write your first paragraph here.",
@@ -146,7 +146,7 @@ const moods = [
     icon: "horn",
     title: "Germanic Symphonic",
     teaser: "",
-    spotify: "",
+    spotify: "https://open.spotify.com/playlist/5Wxk8wEAOrgKrooFg5ZtNy?si=35679b828b79494f",
     startWith: "beethoven-7-2",
     text: [
       // "Write your first paragraph here.",
@@ -165,7 +165,7 @@ const moods = [
     icon: "concerti",
     title: "Concerti",
     teaser: "",
-    spotify: "",
+    spotify: "https://open.spotify.com/playlist/2RaDUd4zKPVdwdwCL0FY8n?si=2f10e240c5934f65",
     startWith: "rachmaninoff-concerto-2",
     text: [
       // "Write your first paragraph here.",
@@ -183,7 +183,7 @@ const moods = [
     icon: "triumphant",
     title: "Triumphant",
     teaser: "",
-    spotify: "",
+    spotify: "https://open.spotify.com/playlist/5uXlM5bTZdqDcTLXDZ0zkZ?si=7b58938812b64dc3",
     startWith: "sibelius-5-3",
     text: [
       // "Write your first paragraph here.",
