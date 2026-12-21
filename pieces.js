@@ -574,9 +574,62 @@ const pieces = {
     composer: "Prokofiev",
     title: "Piano Concerto No. 3: III. Allegro ma non troppo",
     performers: "Lang Lang, Berlin Philharmonic, Sir Simon Rattle",
-    length: "",
+    length: "10:22",
     story: `Premiered in Chicago in 1921 with Prokofiev at the piano. Where the Second Concerto broods, this one grins. He called the finale an argument between soloist and orchestra.`,
     listenFor: `Grumpy bassoons and plucked strings start, and the piano barges in with its own opinion. A dreamy middle section follows, then a race to the finish with glittering runs, each finger covering two keys at once.`
+  },
+  "tchaikovsky-5": {
+    composer: "Tchaikovsky",
+    title: "Symphony No. 5: II. Andante cantabile, con alcuna licenza",
+    performers: "Orchestre Philharmonique de Strasbourg, Aziz Shokhakimov",
+    length: "13:14",
+    story: `Written in 1888. In his sketches Tchaikovsky wrote of a symphony about fate and “complete resignation”, yet this movement is one of his most openly loving. After the premiere he told his patroness, Nadezhda von Meck, that he feared it was a failure. Audiences disagreed.`,
+    listenFor: `The famous horn solo after a few dark chords in the low strings, marked “with some freedom”, so every horn player shapes it differently. Then wait for the interruption: the grim fate theme from the first movement crashes in twice, and the love song has to survive it.`
+  },
+
+  "tchaikovsky-violin-1": {
+    composer: "Tchaikovsky",
+    title: "Violin Concerto: I. Allegro moderato",
+    performers: "Janine Jansen",
+    length: "18:22",
+    story: `Written in a few weeks in 1878 by Lake Geneva, where Tchaikovsky was recovering from a disastrous marriage. The violinist it was meant for called it unplayable, and when it was finally premiered in Vienna in 1881, the feared critic Eduard Hanslick wrote that it “stinks to the ear”. It is now one of the most loved violin concertos of all.`,
+    listenFor: `The violin's entrance: a few hesitant, searching notes before the big melody. Halfway through, the orchestra stops for the soloist's cadenza. When it ends, a flute softly takes the theme back while the violin decorates around it.`
+  },
+
+  "bruch-violin": {
+    composer: "Bruch",
+    title: "Violin Concerto No. 1: I. Vorspiel. Allegro moderato",
+    performers: "Joshua Bell, Academy of St Martin in the Fields, Sir Neville Marriner",
+    length: "8:42",
+    story: `Bruch wrote many works, but this concerto from 1866, revised with help from the great violinist Joseph Joachim, eclipsed them all, which annoyed him for the rest of his life. He had sold the rights for a one-off fee, so he saw little of the money it went on to earn.`,
+    listenFor: `A soft drum roll and a woodwind call, and the violin answers alone, like someone improvising out loud. “Vorspiel” means prelude: this movement doesn't really end, it flows straight into the slow movement, so let the next track run.`
+  },
+
+  "scriabin-f": {
+    composer: "Scriabin",
+    title: "Piano Concerto in F-sharp minor, Op. 20: I. Allegro",
+    performers: "Daniil Trifonov, Mariinsky Orchestra, Valery Gergiev",
+    length: "7:20",
+    story: `Scriabin's only concerto, written in his mid-twenties. He studied at the Moscow Conservatory at the same time as Rachmaninoff, and as a student he damaged his right hand from over-practising. Later he became a mystic who saw colours in chords and planned a final work to transform humanity. Here he still sounds like a Russian Chopin.`,
+    listenFor: `The piano enters almost straight away with a melancholy, sighing theme. Unlike Rachmaninoff, Scriabin doesn't pit piano against orchestra: the soloist mostly weaves through the orchestral sound, like a voice thinking aloud.`
+  },
+
+  "wagner-parsifal": {
+    composer: "Wagner",
+    title: "Parsifal, Act 3: “Höchsten Heiles Wunder!”",
+    performers: "Berlin Philharmonic, Herbert von Karajan",
+    length: "4:46",
+    story: `The very end of Wagner's last opera, premiered at his own festival theatre in Bayreuth in 1882, months before his death. Parsifal, the “pure fool”, has found his way back to the knights of the Holy Grail and heals their wounded community. The final words are a riddle: “Redemption to the Redeemer!”`,
+    listenFor: `Voices from high above, as if from a dome, and a rising six-note figure known as the “Dresden Amen”. The music never hurries: it just keeps glowing until it seems to dissolve into light.`
+  },
+
+  "handel-zadok": {
+    composer: "Handel",
+    title: "Zadok the Priest, HWV 258",
+    performers: "The English Concert, Trevor Pinnock, Simon Preston",
+    length: "5:16",
+    story: `Written for the coronation of King George II in 1727 and sung at every British coronation since, most recently for Charles III in 2023. If it sounds familiar, the UEFA Champions League anthem is closely modelled on it.`,
+    listenFor: `The build-up: well over a minute of rippling strings growing steadily louder, until the choir bursts in with “Zadok the priest!” Then wait for the shouts of “God save the King!”`
   }
 
 };
