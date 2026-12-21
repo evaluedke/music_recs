@@ -16,24 +16,6 @@ const moods = [
 
   // ------------------------------------------------------------
   {
-    id: "dreaming",
-    icon: "dreaming",
-    title: "Dreaming & Longing",
-    teaser: "",
-    spotify: "",
-    startWith: "brahms-3-3",
-    text: [
-      // "Write your first paragraph here.",
-      // "And a second one here."
-    ],
-    sections: [
-      { heading: "Daydreams", pieces: ["debussy-faune", "yoshimatsu-birds", "dvorak-8-3", "liszt-liebestraum", "schubert-impromptu"] },
-      { heading: "Longing", pieces: ["brahms-3-3", "mahler-5-4", "mahler-4-3"] }
-    ]
-  },
-
-  // ------------------------------------------------------------
-  {
     id: "piano",
     icon: "piano",
     title: "Piano Highlights",
@@ -122,7 +104,24 @@ const moods = [
       { heading: "Comfort and farewell", pieces: ["mahler-2-4", "schubert-quintet", "mahler-9-1", "mahler-9-4"] }
     ]
   },
-
+  
+ // ------------------------------------------------------------
+  {
+    id: "dreaming",
+    icon: "dreaming",
+    title: "Wistful",
+    teaser: "",
+    spotify: "",
+    startWith: "brahms-3-3",
+    text: [
+      // "Write your first paragraph here.",
+      // "And a second one here."
+    ],
+    sections: [
+      { heading: "Daydreams", pieces: ["debussy-faune", "yoshimatsu-birds", "dvorak-8-3", "liszt-liebestraum", "schubert-impromptu"] },
+      { heading: "Longing", pieces: ["brahms-3-3", "mahler-5-4", "mahler-4-3"] }
+    ]
+  },
   // ------------------------------------------------------------
   {
     id: "dramatic",
