@@ -43,7 +43,7 @@ const moods = [
       // "And a second one here."
     ],
     sections: [
-      { heading: "Pieces", pieces: ["ravel-daybreak","ravel-valse","debussy-mer","debussy-clair","debussy-faune", "debussy-reflets"] }
+      { heading: "Pieces", pieces: ["ravel-daybreak","ravel-valse","debussy-mer","debussy-faune","ravel-quartet","bartok-concerto","gershwin-rhapsody","stravinsky-petrushka-1","stravinsky-petrushka-2","debussy-clair", "debussy-reflets"] }
     ]
   },
 
