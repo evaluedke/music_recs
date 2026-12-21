@@ -660,20 +660,20 @@ const pieces = {
 
   "stravinsky-petrushka-1": {
     composer: "Stravinsky",
-    title: "Petrushka, Part 1: The Shrovetide Fair",
+    title: "Petrushka, Part 1: The Shrovetide Fair – Introduction",
     performers: "City of Birmingham Symphony Orchestra, Sir Simon Rattle",
     length: "7:20",
     story: `A ballet for Diaghilev's Ballets Russes, premiered in Paris in 1911 with Nijinsky as Petrushka: a straw puppet who has a soul and falls hopelessly in love. It opens at a winter fair in St Petersburg, full of crowds, drunks, dancers and street musicians.`,
-    listenFor: `Several tunes playing at once, like walking through a crowd. One of them is a street organ playing a French music-hall song. Stravinsky borrowed it thinking it was a folk tune, and had to pay royalties to its composer. At the end the Showman plays his flute and the puppets wake up.`
+    listenFor: `Several tunes playing at once, like walking through a crowd. One of them is a street organ playing a French music-hall song. Stravinsky borrowed it thinking it was a folk tune, and had to pay royalties to its composer. Also listen for a tinkling music box competing with the organ from the other side of the square.`
   },
 
   "stravinsky-petrushka-2": {
     composer: "Stravinsky",
-    title: "Petrushka, Part 1: Russian Dance",
+    title: "Petrushka, Part 1: The Charlatan's Trick",
     performers: "City of Birmingham Symphony Orchestra, Sir Simon Rattle",
     length: "2:32",
-    story: `The three puppets (Petrushka, the Ballerina and the Moor) suddenly jump down from their little theatre and dance among the astonished crowd. Petrushka began life as a concert piece for piano and orchestra, which is why the piano has such a big part.`,
-    listenFor: `The stomping, jerky rhythm of wooden limbs, with the piano hammering away right in the middle of the orchestra. It's the most fun two and a half minutes on the whole site.`
+    story: `Drum rolls silence the fair. A mysterious showman, the Charlatan, opens the curtain of his little puppet theatre: Petrushka, the Ballerina and the Moor hang there lifeless. Then he plays his flute and brings them to life.`,
+    listenFor: `The eerie, low hush after the drums, then the Charlatan's long, winding flute solo, played freely like a spell. Three sharp chords, and the puppets twitch awake. Petrushka began as a concert piece for piano and orchestra, so listen for how the piano starts to take over as they begin to move.`
   }
 
 };
