@@ -8,14 +8,15 @@ function showMoodCards() {
   const container = document.getElementById("mood-cards");
 
   container.innerHTML = moods.map(mood => `
-    <a class="card" href="mood.html?id=${mood.id}">
+    <a class="card ${mood.special ? "special" : ""}" href="mood.html?id=${mood.id}">
       <img class="icon" src="icons/${mood.icon}.png" alt="">
-      <h3>${mood.title}</h3>
-      ${mood.teaser ? `<p>${mood.teaser}</p>` : ""}
+      <div>
+        <h3>${mood.title}</h3>
+        ${mood.teaser ? `<p>${mood.teaser}</p>` : ""}
+      </div>
     </a>
   `).join("");
 }
-
 
 // ---------- MOOD PAGE ----------
 
