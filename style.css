@@ -147,7 +147,27 @@ header p { margin: 0; }
   color: var(--text-soft);
 }
 
+/* The wide Christmas banner above the other cards */
+.card.special {
+  grid-column: 1 / -1;     /* spans the whole row */
+  aspect-ratio: auto;      /* not square */
+  flex-direction: row;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 24px;
+  min-height: 140px;
+  border: 1px solid #e8d3a0;   /* a hint of gold */
+}
 
+.card.special .icon {
+  width: 72px;
+  height: 72px;
+  margin: 0;
+}
+
+.card.special h3 {
+  font-size: 1.4rem;
+}
 /* ---------- 4. MOOD PAGE ---------- */
 
 /* Frosted panel so the long texts stay easy to read on the chrome */
