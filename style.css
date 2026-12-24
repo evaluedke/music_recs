@@ -157,6 +157,8 @@ header p { margin: 0; }
   gap: 24px;
   min-height: 140px;
   border: 1px solid #e8d3a0;   /* a hint of gold */
+  position: relative;
+  overflow: hidden;
 }
 
 .card.special .icon {
@@ -260,4 +262,33 @@ footer a { color: var(--text-soft); }
   .card p { display: none; }   /* teaser hidden on phones, title is enough */
   #mood-page { padding: 22px; }
   .choose { font-size: 1.1rem; letter-spacing: 0.08em; }
+}
+
+/* ---------- SNOW (Christmas) ---------- */
+
+.snow {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;    /* clicks go through the snow */
+}
+
+.snow-page {
+  position: fixed;         /* snow over the whole window */
+  z-index: 10;
+}
+
+.snowflake {
+  position: absolute;
+  top: -10%;
+  color: #ffffff;
+  text-shadow: 0 0 3px rgba(0, 0, 0, 0.5);   /* visible on the silver background */
+  animation: snowfall linear infinite;
+}
+
+@keyframes snowfall {
+  to {
+    top: 110%;
+    transform: translateX(40px) rotate(360deg);
+  }
 }
