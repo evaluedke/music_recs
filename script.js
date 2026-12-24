@@ -16,6 +16,8 @@ function showMoodCards() {
       </div>
     </a>
   `).join("");
+    // Snow on the Christmas banner
+  document.querySelectorAll(".card.special").forEach(card => makeSnow(card, 25));
 }
 
 // ---------- MOOD PAGE ----------
@@ -43,6 +45,8 @@ function showMoodPage() {
     ${playlistButton(mood)}
     ${mood.sections.map(sectionHtml).join("")}
   `;
+    // Snow over the whole Christmas page
+  if (mood.special) makeSnow(document.body, 50);
 }
 
 function playlistButton(mood) {
