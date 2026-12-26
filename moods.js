@@ -18,7 +18,7 @@ const moods = [
   {
     id: "christmas",
     icon: "christmas-tree",
-    special: true,          // shows it as a wide banner
+    special: false,          // shows it as a wide banner
     title: "Christmas",
     teaser: "",
     spotify: "https://open.spotify.com/album/3uNrkskVhnEnKsup3Cv7wP?si=ux6DUV7YSIChqDg9IoE3YQ",
