@@ -14,22 +14,6 @@
 
 const moods = [
 
-    // ------------------------------------------------------------
-  {
-    id: "christmas",
-    icon: "christmas-tree",
-    special: false,          // shows it as a wide banner
-    title: "Christmas",
-    teaser: "",
-    spotify: "https://open.spotify.com/album/3uNrkskVhnEnKsup3Cv7wP?si=ux6DUV7YSIChqDg9IoE3YQ",
-    startWith: "",
-    text: [
-      // "Write your first paragraph here."
-    ],
-    sections: [
-      { heading: "Christmas Playlist", pieces: [""] }
-    ]
-  },
 
   // ------------------------------------------------------------
   {
